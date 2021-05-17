@@ -1,5 +1,7 @@
 # Welcome to the remotes wiki!
 
+![](https://www.pngkey.com/png/full/137-1379340_wip-work-in-progress-png.png)
+
 **Quick installation guide**
 
 1. Kodi & ELEC
