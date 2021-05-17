@@ -11,6 +11,7 @@ AmRemote:
 Meson_IR:
 
 > copy YOURMAPNAME to /storage/.config/rc_keymaps
+
 > copy rc_maps.cfg to /storage/.config
 
 Android & Android TV
