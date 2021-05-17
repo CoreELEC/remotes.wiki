@@ -2,18 +2,18 @@
 
 **Quick installation guide**
 
-Kodi & ELEC
+1. Kodi & ELEC
 
-AmRemote:
+   a. AmRemote:
 
-> copy remote.conf to /storage/.config
+   > copy remote.conf to /storage/.config
 
-Meson_IR:
+   b. Meson_IR:
 
-> copy YOURMAPNAME to /storage/.config/rc_keymaps
+   > copy YOURMAPNAME to /storage/.config/rc_keymaps
 
-> copy rc_maps.cfg to /storage/.config
+   > copy rc_maps.cfg to /storage/.config
 
-Android & Android TV
+2. Android & Android TV
 
-> copy remote.cfg to /etc
+   > copy remote.cfg to /etc
