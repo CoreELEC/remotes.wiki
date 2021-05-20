@@ -1,7 +1,3 @@
-# Welcome to the remotes wiki!
-
-**Quick installation guide**
-
 1. Kodi & ELEC
 
    a. AmRemote:
