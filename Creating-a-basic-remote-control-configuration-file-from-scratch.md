@@ -60,9 +60,13 @@ On soc Amlogic only blocks 0x, BB and CCCC are needed for remote.conf.
 
 CCCC is the factory code.
 
-The factory code is inserted as such:
+The factory code is inserted as `factory_code = 0xCCCC0001`
 
-`factory_code = 0xCCCC0001`
+Mouse events are entered between `mouse_begin` and `mouse_end`
+
+Key events are entered between `key_begin` and `key_end`
+
+Repeat key events are entered between `repeat_key_begin` and `repeat_key_end`
 
 ## Example
 
@@ -72,7 +76,7 @@ In this example, we press the power button on remote control and run the dmesg -
 
 The factory code is: `7f80`
 
-Adjust factory_code to: 0x`7f80`0001
+Change factory_code to: 0x`7f80`0001
 
 The remote control key code is: `0x51`
 
