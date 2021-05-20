@@ -30,7 +30,7 @@ If the remote control is compatible there should be a message:
 
 `[ 9087.000717@0] meson-remote ff808040.meson-remote: invalid custom:0xae517f80`
 
->If there is no message, the remote is most likely incompatible.
+>**If there is no message, the remote is most likely incompatible.**
 
 5. Enter data into remote.conf
 
