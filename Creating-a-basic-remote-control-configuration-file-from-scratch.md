@@ -72,9 +72,9 @@ In this example, we press the power button on remote control and run the dmesg -
 
 The factory code is: `7f80`
 
-The remote control key code is: `0x51`
-
 Adjust factory_code to: 0x`7f80`0001
+
+The remote control key code is: `0x51`
 
 The KEY_POWER event from [**input-event-codes.h**](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/input-event-codes.h#n64) is: `116`
 
