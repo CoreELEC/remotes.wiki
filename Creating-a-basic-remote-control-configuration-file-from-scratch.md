@@ -57,6 +57,7 @@ The command key is structured as follows:
 On soc Amlogic only blocks 0x, BB and CCCC are needed for remote.conf.
 
 0xBB is the code send by keypress.
+
 CCCC is the factory code.
 
 The factory code is inserted as such:
@@ -69,14 +70,15 @@ In this example, we press the power button on remote control and run the dmesg -
 
 [ 9087.000717@0] meson-remote ff808040.meson-remote: invalid custom:`0xae517f80`
 
-The remote control code is: `0x51`
 The factory code is: `7f80`
+
+The remote control key code is: `0x51`
 
 Adjust factory_code to: 0x`7f80`0001
 
 The KEY_POWER event from [**input-event-codes.h**](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/input-event-codes.h#n64) is: `116`
 
-In remote.conf this is entered between `key_begin` and `key_end` as `0x51 116`
+In remote.conf this would be entered between `key_begin` and `key_end` as `0x51 116`
 
 **IMPORTANT**: ensure there is a space between the two data `0x51` `116`
 
