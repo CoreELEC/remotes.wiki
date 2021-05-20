@@ -34,7 +34,7 @@ If the remote control is compatible there should be a message:
 
 5. Enter data into remote.conf
 
-run `vi remote.conf` and enter the data where required.
+run `vi remote.conf` and enter the data under the corresponding headers.
 
 6. Location
 
