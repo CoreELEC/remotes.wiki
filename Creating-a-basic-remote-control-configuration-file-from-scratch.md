@@ -48,13 +48,20 @@ Copy remote.conf to /storage/.config
 
 ## Understanding the format
 
-The command is structured as follows:
+The command key is structured as follows:
 
 0x | AA | BB | CCCC
 -- | -- | -- | ----
 0x | ae | 51 | 7f80
 
-On soc Amlogic only blocks 0x and BB are needed for remote.conf.
+On soc Amlogic only blocks 0x, BB and CCCC are needed for remote.conf.
+
+0xBB is the code send by keypress.
+CCCC is the factory code.
+
+The factory code is inserted as such:
+
+`factory_code = 0xCCCC0001`
 
 ## Example
 
@@ -63,6 +70,9 @@ In this example, we press the power button on remote control and run the dmesg -
 [ 9087.000717@0] meson-remote ff808040.meson-remote: invalid custom:`0xae517f80`
 
 The remote control code is: `0x51`
+The factory code is: `7f80`
+
+Adjust factory_code to: 0x`7f80`0001
 
 The KEY_POWER event from [**input-event-codes.h**](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/input-event-codes.h#n64) is: `116`
 
