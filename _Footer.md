@@ -1,1 +1,1 @@
-**work in progress**
+Repository for AmRemote & Meson IR Remote Controllers
