@@ -88,6 +88,6 @@ In remote.conf this would be entered between `key_begin` and `key_end` as `0x51 
 
 Repeat till each key has been mapped.
 
-## Sample remote.cfg
+## Sample remote.conf
 
 For reference, a sample configuration file with the most frequently used commands prelisted, can be found [here](https://pastebin.com/wJhHaBiN)
