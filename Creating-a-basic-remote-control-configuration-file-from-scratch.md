@@ -48,13 +48,13 @@ Copy remote.conf to /storage/.config
 
 ## Understanding the format
 
-The command key is structured as follows:
+The key command is structured as follows:
 
 0x | AA | BB | CCCC
 -- | -- | -- | ----
 0x | ae | 51 | 7f80
 
-On soc Amlogic only blocks 0x, BB and CCCC are needed for remote.conf.
+On soc Amlogic only sections 0x, BB and CCCC are needed for remote.conf.
 
 0xBB is the code send by keypress.
 
@@ -70,9 +70,9 @@ Repeat key events are entered between `repeat_key_begin` and `repeat_key_end`
 
 ## Example
 
-In this example, we press the power button on remote control and run the dmesg -c command.
+In this example, the power button on remote control is pressed, then the `dmesg -c` command is executed in SSH.
 
-[ 9087.000717@0] meson-remote ff808040.meson-remote: invalid custom:`0xae517f80`
+Reply: [ 9087.000717@0] meson-remote ff808040.meson-remote: invalid custom:`0xae517f80`
 
 The factory code is: `7f80`
 
