@@ -6,7 +6,7 @@ IR Learning Remotes are able to use commands from a variety of other remotes (ca
 
 ## Basic instructions
 
-**NOTE:** These instructions should work with most types of factory bundled IR Learning Remotes
+_**These instructions should work with most types of factory bundled IR Learning Remotes**_
 
 1. On the IR Learning Remote, press the (blue) Power Button for 5 seconds, until the LED indicator remains on.
 2. Press a (blue) Study Button. The LED indicator should start flashing, indication the remote is ready to learn.
@@ -15,8 +15,9 @@ IR Learning Remotes are able to use commands from a variety of other remotes (ca
 5. The LED indicator blinks 3 times on the IR Learning Remote then stays on. The Study Button has been programmed.
 6. Repeat steps 2 to 4 till all Study Buttons have been programmed.
 7. Once finished programming the IR Learning Remote, press any button outside the Study Zone. The LED indicator will turn off.
-8. If the study fails, the LED blinks 5 times. Simply repeat the steps.
 
-**SELECT MODELS ONLY**
+**NOTE**: If the study fails, the LED blinks 5 times. Simply repeat the steps.
+
+## Select models only
 
 * Press the upper-leftmost key and the bottom right corner key at the same time for 7 seconds until the LED indicator blinks 3 times to reset the IR Learning Remote.
