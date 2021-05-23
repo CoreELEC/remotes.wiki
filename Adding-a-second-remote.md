@@ -28,4 +28,4 @@ Amlogic devices can have two remotes controllers work in tandem.
 
 ## Sample remotesecond.conf
 
-For reference, a sample configuration file with the most frequently used commands prelisted, can be found [here](https://pastebin.com/Ma2zyWRE)
+For reference, a sample configuration file can be found [here](https://pastebin.com/Ma2zyWRE)
