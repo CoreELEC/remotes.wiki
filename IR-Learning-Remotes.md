@@ -6,7 +6,7 @@ IR Learning Remotes are able to use commands from a variety of other remotes (ca
 
 ## Basic instructions
 
-**NOTE:** These instructions should work with most types of basic IR Learning Remotes
+**NOTE:** These instructions should work with most types of factory bundled IR Learning Remotes
 
 1. On the IR Learning Remote, press the (blue) Power Button for 5 seconds, until the LED indicator remains on.
 2. Press a (blue) Study Button. The LED indicator should start flashing, indication the remote is ready to learn.
