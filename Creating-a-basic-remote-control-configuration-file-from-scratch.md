@@ -90,4 +90,4 @@ Repeat till each key has been mapped.
 
 ## Sample remote.conf
 
-For reference, a sample configuration file with the most frequently used commands prelisted, can be found [here](https://pastebin.com/wJhHaBiN)
+For reference, a sample configuration file can be found [here](https://pastebin.com/wJhHaBiN)
