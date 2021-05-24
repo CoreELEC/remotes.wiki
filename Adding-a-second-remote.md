@@ -16,7 +16,7 @@ Amlogic devices can have two remotes controllers work in tandem.
 
    run `remotecfg remotesecond.conf`
 
-**NOTE**: some devices may require the second remote to be called during startup. To achieve this, add the following to to autostart.sh:
+**NOTE**: some devices may require the second remote to be called during startup. To achieve this, add the following to autostart.sh:
 
 > #!/bin/bash
 
