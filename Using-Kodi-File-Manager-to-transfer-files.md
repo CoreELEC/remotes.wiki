@@ -64,7 +64,7 @@ Accept default settings and click `OK`:
  
   ![image](https://user-images.githubusercontent.com/49594656/119304113-67bdb180-bc2c-11eb-9bf7-1d80c0f2a4bf.png)
  
-Select _storage_:  
+Select `storage`:  
  
   ![image](https://user-images.githubusercontent.com/49594656/119304179-7efc9f00-bc2c-11eb-9848-398c4cdc2cbf.png)
  	 
@@ -84,7 +84,7 @@ Ensure the destination folder is in the left pane, the files to be copied in the
  
   ![image](https://user-images.githubusercontent.com/49594656/119304323-b53a1e80-bc2c-11eb-9f55-b7d4492c2550.png)
  
-Select the file to be copied, right click and choose `Copy`:  
+Select the file to be copied, bring up the menu and choose `Copy`:  
  
   ![image](https://user-images.githubusercontent.com/49594656/119304373-c551fe00-bc2c-11eb-9bf4-5babe6cb6831.png)
  
