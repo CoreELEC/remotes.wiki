@@ -118,12 +118,4 @@ The configuration file needs to be saved as:
  
 and has to include the following content:
  
-`meson-ir  *  KEYMAPNAME` 
- 
-### Disclaimer  	 
- 
- All  information  provided  “ as  is ”  and  on  an  “ as  available ”  basis.  You  agree  that  you  use  the  information  included  in  this  how-to  entirely  at  your  own  risk.  
- 
-The  Maintainer  gives  no  warranty  and  accepts  no  responsibility  or  liability  for  the  accuracy  or  the  completeness  of  the  information  and  materials  contained  in  this  how-to.   
- 
-Under  no  circumstances  will  The Maintainer  be  held  responsible  or  liable  in  any  way  for  any  claims,  damages,  losses,  expenses,  costs  or  liabilities  whatsoever  (including,  without  limitation,  any  direct  or  indirect  damages  for  loss  of  profits,  business  interruption  or  loss  of  information)  resulting  or  arising  directly  or  indirectly  from  your  use  of  or  inability  to  use  this  how-to,  or  from  your  reliance  on  the  information  and  material  on  this  how-to,  even  if  the  author  has  been  advised  of  the  possibility  of  such  damages  in  advance.
+`meson-ir  *  KEYMAPNAME`
