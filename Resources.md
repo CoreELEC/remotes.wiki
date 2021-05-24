@@ -2,7 +2,7 @@
 
 Find a list of tools needed to create configuration files.
 
-## Tools
+## Basic tools
 
 * [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) is an SSH and Telnet client for Windows.
 * [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) users can make use of the `ssh root@ip_address` shell command.
