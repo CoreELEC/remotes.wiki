@@ -9,6 +9,13 @@ Find a list of tools needed to create configuration files.
 * [vi](https://www.cs.colostate.edu/helpdocs/vi.html) is a basic command line editor that can be used for editing files from within an SSH session.
 * [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) is a GUI for configuring mappings for remotes, keyboard and other inputs supported by Kodi.
 
+## References
+
+* [ir_keytable](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-keytable.1.html) a swiss-knife tool to handle Remote Controllers.
+* [rc_keymap](http://manpages.ubuntu.com/manpages/focal/en/man5/rc_keymap.5.html) - toml file describing remote control keymap
+
+
+
 
 
 
