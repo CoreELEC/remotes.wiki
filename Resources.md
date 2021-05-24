@@ -7,6 +7,7 @@ Find a list of tools needed to create configuration files.
 * [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) is an SSH and Telnet client for Windows.
 * [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) users can make use of the `ssh root@ip_address` shell command.
 * [vi](https://www.cs.colostate.edu/helpdocs/vi.html) is a basic command line editor that can be used for editing files from within an SSH session.
+* [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) is a GUI for configuring mappings for remotes, keyboard and other inputs supported by Kodi.
 
 
 
