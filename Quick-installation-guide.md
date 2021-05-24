@@ -1,3 +1,9 @@
+## Abstract
+
+The remote configuration files have to reside in specific locations for the operating system to find them.
+
+## Basic instructions
+
 1. Kodi & ELEC
 
    a. AmRemote:
