@@ -1,5 +1,13 @@
+## Abstract
+
+Find a list of tools needed to create configuration files.
+
 ## Tools
 
 * [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) is an SSH and Telnet client for Windows.
-* [Rufus](https://rufus.ie/en/) is a tool to create bootable USB drives in Windows.
-* [UNetbootin](https://unetbootin.github.io/) is a tool for creating bootable Live USB drives in macOS.
+* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) users can make use of the `ssh root@ip_address` shell command.
+* [vi](https://www.cs.colostate.edu/helpdocs/vi.html) is a basic command line editor that can be used to edit files from within an SSH session.
+
+
+
+
