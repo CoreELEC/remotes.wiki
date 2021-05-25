@@ -13,10 +13,12 @@ Find a list of tools needed to create configuration files.
 
 ## References
 
-
-
 * [rc_keymap](http://manpages.ubuntu.com/manpages/focal/en/man5/rc_keymap.5.html) - toml file describing remote control keymap
 * [input-event-codes.h](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/input-event-codes.h#n64) - list of Linux event codes
+
+## Samples
+
+* [remote.conf](https://github.com/codesnake/amremote/blob/master/remote.conf)
 
 
 
