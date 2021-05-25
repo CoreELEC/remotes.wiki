@@ -18,7 +18,7 @@ Find a list of tools needed to create configuration files.
 
 ## Samples
 
-* [remote.conf](https://github.com/CoreELEC/remotes/blob/main/resources/AmRemote/remote.conf) -sample AmRemote configuration file
+* [remote.conf](https://github.com/CoreELEC/remotes/blob/main/resources/AmRemote/remote.conf) - sample AmRemote configuration file
 * [rc_maps](https://github.com/CoreELEC/remotes/blob/main/resources/Meson_IR/rc_maps.cfg) - sample Meson_IR rc_maps.cfg
 * [KEYMAP](https://github.com/CoreELEC/remotes/blob/main/resources/Meson_IR/KM_S905X) - sample Meson_IR KEYMAP (KM_S905X)
 
