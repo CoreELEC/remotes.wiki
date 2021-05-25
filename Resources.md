@@ -18,7 +18,7 @@ Find a list of tools needed to create configuration files.
 
 ## Samples
 
-* [remote.conf](https://github.com/codesnake/amremote/blob/master/remote.conf)
+* [remote.conf](https://github.com/CoreELEC/remotes/blob/main/resources/AmRemote/remote.conf)
 
 
 
