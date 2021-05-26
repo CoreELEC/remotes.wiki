@@ -1,15 +1,19 @@
 ## Abstract
 
-Find a list of tools needed to create configuration files.
+This part of the Wiki contains everything needed to create a configuration file
+
+* Software tools to access the device and create configuration files
+* Reference files
+* Example configuration files
 
 ## Basic tools
 
-* [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) is an SSH and Telnet client for Windows.
-* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) users can make use of the `ssh root@ip_address` shell command.
-* [vi](https://www.cs.colostate.edu/helpdocs/vi.html) is a basic command line editor that can be used for editing files from within an SSH session.
-* [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) is a GUI for configuring mappings for remotes, keyboard and other inputs supported by Kodi.
-* [ir_keytable](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-keytable.1.html) a swiss-knife tool to handle Remote Controllers.
-* [irc-ctl](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-ctl.1.html) a swiss-knife tool to handle raw IR and to set lirc options.
+* [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - SSH (and Telnet) client for Windows
+* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) - from terminal execute: `ssh root@ip_address`
+* [vi](https://www.cs.colostate.edu/helpdocs/vi.html) - a basic command line editor that can be used for editing files from within an SSH session _`Build in`_
+* [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) - a GUI for configuring mappings for remotes, keyboard and other inputs supported by Kodi _`Kodi repository`_
+* [ir_keytable](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-keytable.1.html) - a swiss-knife tool to handle Remote Controllers. _`Build in`_
+* [irc-ctl](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-ctl.1.html) - a swiss-knife tool to handle raw IR and to set lirc options. _`Build in`_
 
 ## References
 
