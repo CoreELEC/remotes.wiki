@@ -5,7 +5,9 @@ The NEC IR transmission protocol uses pulse distance encoding of the message bit
 * Logical '0' – a 562.5µs pulse burst followed by a 562.5µs space, with a total transmit time of 1.125ms
 * Logical '1' – a 562.5µs pulse burst followed by a 1.6875ms space, with a total transmit time of 2.25ms
 
-When a key is pressed on the remote controller, the message transmitted consists of the following, in order:
+![image](https://user-images.githubusercontent.com/49594656/119725509-a5d9f180-be35-11eb-8ff1-63f1c5b71b0d.png)
+
+When a key is pressed on the remote controller, the message transmitted consists of the following (in order):
 
 * a 9ms leading pulse burst (16 times the pulse burst length used for a logical data bit)
 * a 4.5ms space
@@ -17,7 +19,7 @@ When a key is pressed on the remote controller, the message transmitted consists
 
 The four bytes of data bits are each sent least significant bit first. 
 
-Following picture illustrates the format of an NEC IR transmission frame, for an address of 00h (00000000b) and a command of ADh (10101101b).
+The following figure illustrates the format of an NEC IR transmission frame, for an address of 00h (00000000b) and a command of ADh (10101101b).
 
 ![image](https://user-images.githubusercontent.com/49594656/119724073-d882ea80-be33-11eb-9803-fbda94c58ffa.png)
 
@@ -34,7 +36,9 @@ If the key on the remote controller is kept depressed, a repeat code will be iss
 * a 2.25ms space
 * a 562.5µs pulse burst to mark the end of the space (and hence end of the transmitted repeat code).
 
-Following picture illustrates the transmission of two repeat codes after an initial message frame is sent:
+![image](https://user-images.githubusercontent.com/49594656/119725687-da4dad80-be35-11eb-9743-05d37c968997.png)
+
+The following figure illustrates the transmission of two repeat codes after an initial message frame is sent:
 
 ![image](https://user-images.githubusercontent.com/49594656/119724561-78407880-be34-11eb-868d-7aafbf6cf145.png)
 
