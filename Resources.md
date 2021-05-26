@@ -2,7 +2,7 @@
 
 This part of the Wiki contains everything needed to create a configuration file
 
-* Software tools to access the device and create configuration files
+* Tools to access the device and create configuration files
 * Reference files
 * Example configuration files
 
