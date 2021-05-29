@@ -1,6 +1,6 @@
 ## Welcome to The Repository for AmRemote & Meson IR Remote Controllers Wiki
 
-The Repository for AmRemote & Meson IR Remote Controllers aims to be a Central Resource for Amlogic compatible Remote Control Units (RCU).
+[The Repository for AmRemote & Meson IR Remote Controllers](https://github.com/CoreELEC/remotes) aims to be a Central Resource for Amlogic compatible Remote Control Units (RCU).
 
 ## Disclaimer
 
