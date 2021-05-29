@@ -1,30 +1,52 @@
-## ![ce_logo](https://user-images.githubusercontent.com/49594656/119928723-c7280400-bf41-11eb-9e42-7260f28facdd.png)
+## ![ce_logo](https://user-images.githubusercontent.com/49594656/120059476-7387ea00-c017-11eb-94ed-b1411e592e93.png)
 
 | **The information contained within this document applies to CoreELEC ONLY!** |
 |---| 
 
-### This HowTo applies to following devices:
+### This how-to applies to following devices:
 
-    Odroid N2
-    Odroid C4
-    Odroid HC4
-    Amlogic devices with bl301 injection
+   *  Odroid N2
+   *  Odroid C4
+   *  Odroid HC4
+   *  Amlogic devices with bl301 injection
 
-### Use predefined IR wake up code
+### Index
 
-There is a list of predefined IR power codes available in **CoreELEC settings**.
+1. [Using a predefined IR wakeup code](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#1-using-a-predefined-ir-wakeup-code)
+2. [Obtaining the power code via SSH](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#2-obtaining-the-power-code-via-ssh)
+3. [Using a remotewakeup user file](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#3-using-a-remotewakeup-user-file)
+4. [Error messages](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#4-error-messages)
+5. [Editing config.ini](https://github.com/betatester3016/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#5-editing-configini)
 
-Navigate to: Settings / CoreELEC / Hardware / IR Remote Power Code
+----
+
+### 1. Using a predefined IR wakeup code
+
+CoreELEC comes with a list of predefined IR power codes. There are codes are for:
+
+   *  Hardkernel
+   *  Minix
+   *  Beelink
+   *  Beelink 2
+   *  Khadas
+   *  Khadas VTV
+   *  MCE
+   *  ...
+
+This option can be accessed by navigating to: 
+
+| Settings &rarr; CoreELEC &rarr; Hardware &rarr; IR Remote Power Code |
+|:---:|
 
 ![Untitled-1](https://user-images.githubusercontent.com/49594656/119930656-74e8e200-bf45-11eb-8650-ab884326ecb5.png)
 
-### Obtain IR wake up code by command line
+### 2. Obtaining the power code via SSH
 
-Sometimes there is no matching IR power code predefined. Use this option to find your unique IR power code.
+If there is no matching IR power code predefined, this option can be used to find the devices unique IR power code.
 
-As CoreELEC uses meson-ir by default you are able to scan your IR remote wakeup code and apply it to your **config.ini**
+Since CoreELEC uses Meson_IR by default, it is possible to scan a device for the IR remote wakeup code and apply this code to the file **config.ini**
  
-If you use meson-remote you have to temporary remove any **remote.conf** located in: 
+If a Meson_IR remote is used with the device, it is important to remove or rename any **remote.conf** located in:
 
       /flash/
 
@@ -32,82 +54,106 @@ and, or,
 
      /storage/.config/
 
-After a reboot the meson-ir device will be active.
+After a reboot, the Meson_IR device will be active.
 
-Firstly you need to SSH into your device and then stop the **Kodi** and **eventlircd** services:
+SSH into the device and stop the **Kodi** and **eventlircd** services:
 
      systemctl stop kodi
      systemctl stop eventlircd
 
-Next you need to run ir-keytable with option -u:
+Next run ir-keytable with option -u:
 
      ir-keytable -u
 
-Press now the desired button for wake up on your IR remote. If the decoded protocol is implemented a code like this will be shown:
+On the remote, press a preferred button to wake up the IR remote. If the decoded protocol is implemented a code similar to this one be shown:
 
      Received IRMP code: remotewakeup='0xbf40fe01', decode_type='0x0', remotewakeupmask='0xffffffff'
 
-Add this values in your **config.ini** and reboot. On next suspend/power off you should be able to wake up the device with your previously scanned IR code.
+Enter these values to the **config.ini** file.
 
----
+On the next suspend/power off, the device should now be able to wake up by pressing the preferred button with the previously scanned IR code.
 
-| **Since 2021-FEB-19 (name).remotewakeup user file is supported in CoreELEC-19:** |
-|---|  
+### 3. Using a remotewakeup user file
 
-Just place your custom IR wakeup code in a new file in **/storage/.config**.
+Support for a remote wakeup user file was implemented into CoreELEC February 2021
 
-### Example (H96Pro+ remote)
+Naming convention: 
 
-Filename: 
+      (name).remotewakeup 
+      eq: mytvbox.remotewakeup
 
-      H96Pro+.remotewakeup
+Custom wakeup code file syntax:
 
-Content of the file:
-
-      remotewakeup='0xbf40fe01'
+      remotewakeup='0xaabbffff'
       decode_type='0x0'
-      remotewakeupmask='0xffffffff'
+      remotewakeupmask='0xaabbffff'
 
-After a reboot the IR wakeup code should become available in the predefined list in CoreELEC settings.
+Location: **/storage/.config/**
 
-If you get a error message like this: 
+**The following example is for a H96Pro+ remote**
+
+     touch /storage/.config/H96Pro+.remotewakeup
+     vi /storage/.config/H96Pro+.remotewakeup
+
+insert:
+
+     remotewakeup='0xbf40fe01'
+     decode_type='0x0'
+     remotewakeupmask='0xffffffff'
+
+[ESC] :wq [ENTER]
+
+    reboot now
+
+After reboot the IR wakeup code should be available in CoreELEC settings.
+
+### 4. Error messages
+
+When receiving: 
 
        /sys/class/rc/: No such file or Directory 
 
-please force first meson-ir modus by touch a file like this: 
+force meson-ir modus first like this:
 
-       /storage/.config/remote.force_meson_ir
+       touch /storage/.config/remote.force_meson_ir
+       reboot now
 
-After a reboot the command above should work. When **the code got decoded the touched file can be deleted** to be able to use meson-remote again.
+After reboot the above command should work and the file remote.force_meson_ir can be deleted to re-enable the meson-ir protocol again.
 
-If the decoded protocol is not implemented you will receive a message like this:
+If the decoded protocol is not implemented a message similar to this one will appear:
 
        Received IRMP code: scancode='0x00251001', IRMP protocol = 7, decode_type is undefined!
 
-Then a implementation/code mapping for u-boot would be needed.
+In this case an implementation/code mapping for u-boot would be needed.
 
-If you receive nothing at all you will need to debug the IR pulses to detect the correct IR protocol:
+If there is no message, the IR pulses need to be debugged to detect the correct IR protocol:
 
        echo 2 > /sys/module/rc_core/parameters/debug
 
-The received IR pulses will be printed to the kernel console and can be read by entering **dmesg**.
+The received IR pulses will be printed to the kernel console and can be read by entering 
 
-### Edit config.ini
+      dmesg
 
-The easiest way is to insert your eMMC/SD card to a PC and edit the values **remotewakeup**, **decode_type** and **remotewakeupmask** in the **config.ini** file by a unix compatible file editor.
+### 5. Editing config.ini
 
-### The second way is to update via SSH.
+A. External via a computer
+
+The easiest way to edit the config.ini file is to insert the eMMC/(m)SD card with CoreELEC into a computer and edit the values **remotewakeup**, **decode_type** and **remotewakeupmask** with a unix compatible file editor like vi, nano or [vim](https://www.vim.org/download.php)
+
+B. Internal via SSH
+
+       SSH root@ip_address
 
 Make **/flash/** writable:
 
        mount -o rw,remount /flash
 
-Then edit the **config.ini** with your preferred editor like vi or nano:
+Edit **config.ini** with a unix compatible editor:
 
-       nano /flash/config.ini
+       vi /flash/config.ini
 
 After saving type:
 
        sync && reboot
 ---
-By [`Portisch`](https://discourse.coreelec.org/u/portisch/summary)
+##### Source [`Portisch`](https://discourse.coreelec.org/u/portisch/summary)
