@@ -16,7 +16,7 @@
 2. [Obtaining the power code via SSH](https://github.com/CoreELEC/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#2-obtaining-the-power-code-via-ssh)
 3. [Using a remotewakeup user file](https://github.com/CoreELEC/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#3-using-a-remotewakeup-user-file)
 4. [Error messages](https://github.com/CoreELEC/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#4-error-messages)
-5. [Editing config.ini](https://github.com/CoreELEC/remotes/wiki/CoreELEC-IR-Wakeup-Code/_edit#5-editing-configini)
+5. [Editing config.ini](https://github.com/CoreELEC/remotes/wiki/CoreELEC-IR-Wakeup-Code#5-editing-configini)
 
 ----
 
