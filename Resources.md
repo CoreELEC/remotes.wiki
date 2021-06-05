@@ -19,16 +19,12 @@ This part of the Wiki contains everything needed to create a configuration file
 
 * [rc_keymap](http://manpages.ubuntu.com/manpages/focal/en/man5/rc_keymap.5.html) - toml file describing remote control keymap
 * [input-event-codes.h](https://github.com/CoreELEC/remotes/blob/main/resources/Code/input-event-codes.h) - list of Linux event codes
+* [How to change the IR for Mbox](http://openlinux.amlogic.com/@api/deki/files/81/=How_to_change_the_IR_for_Mbox.pdf) - Amlogic application notes
+* [Introducing 'IRMP' as "Infrared-Multiprotocol-Decoder"](https://www.mikrocontroller.net/articles/IRMP_-_english) - English translation of the German document.
+
 
 ## Samples
 
 * [remote.conf](https://github.com/CoreELEC/remotes/blob/main/resources/AmRemote/remote.conf) - sample AmRemote configuration file
 * [rc_maps](https://github.com/CoreELEC/remotes/blob/main/resources/Meson_IR/rc_maps.cfg) - sample Meson_IR rc_maps.cfg
 * [KEYMAP](https://github.com/CoreELEC/remotes/blob/main/resources/Meson_IR/KM_S905X) - sample Meson_IR KEYMAP (KM_S905X)
-
-
-
-
-
-
-
