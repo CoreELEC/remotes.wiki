@@ -9,8 +9,8 @@ This part of the Wiki contains everything needed to create a configuration file
 ## Basic tools
 
 * [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - SSH (and Telnet) client for Windows
-* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) - from terminal execute: 
-* [vim](https://www.vim.org/download.php) - vim provides the power of '[vi](https://www.cs.colostate.edu/helpdocs/vi.html)' with a more complete feature set and GUI for Windows, Linux & MacOS
+* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) - from terminal execute: `ssh root@<device_ip>` 
+* [vim](https://www.vim.org/download.php) - vim provides a GUI to the power of '[vi](https://www.cs.colostate.edu/helpdocs/vi.html)'. For Windows, Linux & macOS
 * [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) - GUI for configuring mappings for input devices supported by Kodi _`Kodi repository`_
 * [ir_keytable](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-keytable.1.html) - swiss-knife tool to handle Remote Controllers. _`Build in`_
 * [irc-ctl](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-ctl.1.html) - swiss-knife tool to handle raw IR and to set lirc options. _`Build in`_
