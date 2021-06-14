@@ -14,6 +14,7 @@ This part of the Wiki contains everything needed to create a configuration file
 * [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) - GUI for configuring mappings for input devices supported by Kodi _`Kodi repository`_
 * [ir_keytable](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-keytable.1.html) - swiss-knife tool to handle Remote Controllers. _`Build in`_
 * [irc-ctl](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-ctl.1.html) - swiss-knife tool to handle raw IR and to set lirc options. _`Build in`_
+* [dmesg](https://man7.org/linux/man-pages/man1/dmesg.1.html) - tool to print or control the kernel ring buffer. _`Build in`_
 
 ## References
 
