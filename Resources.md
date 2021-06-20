@@ -24,6 +24,11 @@ This part of the Wiki contains everything needed to create a configuration file
 * [Introducing 'IRMP' as "Infrared-Multiprotocol-Decoder"](https://www.mikrocontroller.net/articles/IRMP_-_english) - English translation of the German document.
 
 
+## Manuals
+
+* [Installing the Flirc GUI app](https://support.flirc.tv/hc/en-us/sections/200669829-Installing-the-Flirc-GUI-app)
+* [Waking up a computer with Flirc](https://support.flirc.tv/hc/en-us/articles/200904676-Getting-flirc-to-wake-up-your-computer)
+
 ## Samples
 
 * [remote.conf](https://github.com/CoreELEC/remotes/blob/main/resources/AmRemote/remote.conf) - sample AmRemote configuration file
