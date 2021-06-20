@@ -24,10 +24,10 @@ This part of the Wiki contains everything needed to create a configuration file
 * [Introducing 'IRMP' as "Infrared-Multiprotocol-Decoder"](https://www.mikrocontroller.net/articles/IRMP_-_english) - English translation of the German document.
 
 
-## Manuals
+## Related
 
-* [Installing the Flirc GUI app](https://support.flirc.tv/hc/en-us/sections/200669829-Installing-the-Flirc-GUI-app) - Flirc Adapter Guide
-* [Waking up a computer with Flirc](https://support.flirc.tv/hc/en-us/articles/200904676-Getting-flirc-to-wake-up-your-computer) - Flirc Adapter Guide
+* [Flirc Support](https://flirc.tv/downloads) - Support website for the Flirc USB Adapter.
+
 
 ## Samples
 
