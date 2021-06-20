@@ -26,8 +26,8 @@ This part of the Wiki contains everything needed to create a configuration file
 
 ## Manuals
 
-* [Installing the Flirc GUI app](https://support.flirc.tv/hc/en-us/sections/200669829-Installing-the-Flirc-GUI-app)
-* [Waking up a computer with Flirc](https://support.flirc.tv/hc/en-us/articles/200904676-Getting-flirc-to-wake-up-your-computer)
+* [Installing the Flirc GUI app](https://support.flirc.tv/hc/en-us/sections/200669829-Installing-the-Flirc-GUI-app) - Flirc Adapter Guide
+* [Waking up a computer with Flirc](https://support.flirc.tv/hc/en-us/articles/200904676-Getting-flirc-to-wake-up-your-computer) - Flirc Adapter Guide
 
 ## Samples
 
