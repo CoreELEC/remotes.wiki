@@ -8,8 +8,8 @@ This part of the Wiki contains everything needed to create a configuration file
 
 ## Basic tools
 
-* [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - SSH (and Telnet) client for Windows
-* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/) & [Linux](https://www.ssh.com/academy/ssh/command) - from terminal execute: `ssh root@<device_ip>` 
+* [PuTTy](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) - Grahpical SSH (and Telnet) client for Windows
+* [macOS](https://osxdaily.com/2017/04/28/howto-ssh-client-mac/), [Linux](https://www.ssh.com/academy/ssh/command) & [Windows 10](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_overview) - from terminal execute following command line: `ssh root@<device_ip>` 
 * [vim](https://www.vim.org/download.php) - improved version [vi](https://www.cs.colostate.edu/helpdocs/vi.html), the editor distributed with UNIX systems. `For Windows, Linux, macOS, OS/2, Amiga & more`
 * [Kodi Keymap Editor](https://kodi.wiki/view/Add-on:Keymap_Editor) - GUI for configuring mappings for input devices supported by Kodi _`Kodi repository`_
 * [ir_keytable](http://manpages.ubuntu.com/manpages/focal/en/man1/ir-keytable.1.html) - swiss-knife tool to handle Remote Controllers. _`Build in`_
