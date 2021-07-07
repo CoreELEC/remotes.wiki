@@ -5,7 +5,7 @@
 
 ## Troubleshooting steps:
 
-1. **Test the IR remote with a camera.**
+1. **Test the IR remote with a camera.** (1)
    
     Test the IR remote with a digital camera connected to a diplay, such as for example a mobile phone, tablet, webcam or DSLR camera:<br />
 
@@ -25,7 +25,7 @@
 
 3. Reboot / restart / startup the device once all configuration files have been removed.
 
-4. ssh into device:
+4. ssh into the device:
 
 `ssh root@<ip_of_device>`
 
@@ -37,7 +37,7 @@
 6. Try:
 
 `ir-keytable -p NEC,RC-5,RC-6,JVC,SONY -t` <br />
-`ir-keytable -u` (1) <br />
+`ir-keytable -u` (2) <br />
 `ir-keytable -u -v` <br />
 
 7. Another way is to "reset" the decoder status by removing these files:
@@ -52,7 +52,8 @@
 
   **NOTES**: 
 
-(1) `ir-keytable -u` starts the `IRMP` decoder containing most of the known IR protocols. <br />
-(2) this should make the presence of (a) remote configuration file(s) irrelevant.
+(1) Some mobile phones can't be used because its built-in cameras have a filter that removes IR light. Use a different device.
+(2) `ir-keytable -u` starts the `IRMP` decoder containing most of the known IR protocols. <br />
+(3) this should make the presence of (a) remote configuration file(s) irrelevant.
 
 _If there is still no output on the console when pushing buttons on the remote, it is likely the IR transmitter is incompatible or the receiver broken_.
