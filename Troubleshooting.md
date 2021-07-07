@@ -10,7 +10,7 @@
     Test the IR remote with a digital camera connected to a diplay, such as for example a mobile phone, tablet, webcam or DSLR camera: <br /> <br />
     Point the remote at the camera lens, then push a remote button. If the IR transmitter LED turns on or flashes in the display when pressing a key on the remote, the hardware is functional.
 
-![IR Emitter Test](https://user-images.githubusercontent.com/49594656/124685029-10029f00-de96-11eb-9985-c954fba60290.png)
+![IR Emitter](https://user-images.githubusercontent.com/49594656/124686361-99b36c00-de98-11eb-8e08-459bffbce5f0.png)
 
 2. Remove all instances of Meson_IR and AmRemote configuration files on /storage and /flash partition.
 
