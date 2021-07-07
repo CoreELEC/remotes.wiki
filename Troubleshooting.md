@@ -52,7 +52,7 @@
 
   **NOTES**: 
 
-(1) Some mobile phones can't be used because the built-in camera has a filter that removes IR light. Try a different device. <br />
+(1) Some digital cameras can't be used because they have a filter built-in that removes IR light. Try a different device. <br />
 (2) `ir-keytable -u` starts the `IRMP` decoder containing most of the known IR protocols. <br />
 (3) this should make the presence of (a) remote configuration file(s) irrelevant.
 
