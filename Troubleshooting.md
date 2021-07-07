@@ -7,8 +7,11 @@
 
 1. **Test the IR remote with a camera.**
    
-    Test the IR remote with a digital camera connected to a diplay, such as for example a mobile phone, tablet, webcam or DSLR camera: <br /> <br />
-    Point the remote at the camera lens, then push a remote button. If the IR transmitter LED turns on or flashes in the display when pressing a key on the remote, the hardware is functional.
+    Test the IR remote with a digital camera connected to a diplay, such as for example a mobile phone, tablet, webcam or DSLR camera:<br />
+
+    Point the remote at the camera lens, then push a remote button. If the IR transmitter LED turns on or flashes in the display when pressing a key on the remote, the hardware is functional. <br />
+
+    **IMPORTANT**: For Bluetooth remote controls, use the green power button to test for an IR signal.
 
 ![Emitter](https://user-images.githubusercontent.com/49594656/124686686-2bbb7480-de99-11eb-8666-e247af1d60f7.png)
 
