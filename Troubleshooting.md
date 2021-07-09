@@ -45,7 +45,7 @@
 `/flash/remote.disable` <br />
 `/storage/.config/remote.disable`
 
-8. Meson-ir also can be forced by touching (2):
+8. Meson-ir also can be forced by touching (3):
 
 `/flash/remote.force_meson_ir` <br />
 `/storage/.config/remote.force_meson_ir`
