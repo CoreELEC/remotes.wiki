@@ -23,11 +23,10 @@ This part of the Wiki contains everything needed to create a configuration file
 * [How to change the IR for Mbox](http://openlinux.amlogic.com/@api/deki/files/81/=How_to_change_the_IR_for_Mbox.pdf) - Amlogic application notes
 * [Introducing 'IRMP' as "Infrared-Multiprotocol-Decoder"](https://www.mikrocontroller.net/articles/IRMP_-_english) - English translation of the German document.
 
-
 ## Related
 
 * [Flirc Support](https://flirc.tv/downloads) - Support website for the Flirc USB Adapter.
-
+* [Lirc](https://kodi.wiki/view/LIRC) - Using Linux Infrared Remote Control (LIRC) in Kodi.
 
 ## Samples
 
