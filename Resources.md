@@ -1,6 +1,6 @@
 ## Abstract
 
-This part of the Wiki contains everything needed to create a configuration file
+This part of the Wiki contains everything needed to create a configuration file:
 
 * Tools to access the device and create configuration files
 * Reference files
